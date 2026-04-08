@@ -11,13 +11,28 @@ Most engineers do one or the other. I do both.
 
 ---
 
+
+
 ## 🛠️ Tech Stack
 
-**ML & AI:** Scikit-learn · TensorFlow · Gradient Boosting · Random Forest · LangChain · OpenAI API · Groq API
-**Backend:** Python · FastAPI · Flask · Node.js · Express.js
-**Frontend:** React.js · Vite
-**Databases:** PostgreSQL · MongoDB · ChromaDB · PySpark
-**Deployment:** Vercel · Render · Neon
+**ML & AI:** Scikit-learn · Logistic Regression · Random Forest · 
+Gradient Boosting · XGBoost · Feature Engineering · Model Evaluation
+
+**Backend:** Python · FastAPI · Flask · Node.js · Express.js · 
+REST APIs · JWT Authentication · Role-Based Access Control
+
+**Frontend:** React.js · Vite · Axios
+
+**Databases:** PostgreSQL · MongoDB · ChromaDB
+
+**Data Analysis:** NumPy · Pandas · Matplotlib · Seaborn
+
+**Deployment:** Vercel · Render · Neon · SendGrid
+
+**Generative AI:** LangChain · OpenAI API · Groq API · 
+RAG Pipelines · ChromaDB · Prompt Engineering
+
+**Tools:** Git · GitHub · Postman · Jira
 
 ---
 
