@@ -60,8 +60,11 @@ Most engineers do one or the other. I do both.
 
 ## 📊 GitHub Stats
 
-![Ketan's GitHub Stats](https://github-readme-stats.vercel.app/api?username=KetanGopaluni&show_icons=true&theme=default&hide_border=true&count_private=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=KetanGopaluni&layout=compact&theme=default&hide_border=true)
+![Profile Views](https://komarev.com/ghpvc/?username=KetanGopaluni&color=0077B5&style=flat&label=Profile+Views)
+![GitHub followers](https://img.shields.io/github/followers/KetanGopaluni?style=flat&color=0077B5)
+![GitHub stars](https://img.shields.io/github/stars/KetanGopaluni?style=flat&color=0077B5)
+
+[![GitHub Streak](https://streak-stats.demolab.com?user=KetanGopaluni&theme=default&hide_border=true)](https://git.io/streak-stats)
 
 ---
 
