@@ -51,4 +51,4 @@ RAG Pipelines · ChromaDB · Prompt Engineering
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-ketan--gopaluni-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ketan-gopaluni/)
 [![Email](https://img.shields.io/badge/Email-gketan456@gmail.com-D14836?style=flat&logo=gmail&logoColor=white)](mailto:gketan456@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-gketan456-181717?style=flat&logo=github&logoColor=white)](https://github.com/gketan456)
+[![GitHub](https://img.shields.io/badge/GitHub-gketan456-181717?style=flat&logo=github&logoColor=white)](https://github.com/KetanGopaluni)
