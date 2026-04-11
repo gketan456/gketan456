@@ -40,9 +40,10 @@ RAG Pipelines · ChromaDB · Prompt Engineering
 
 | Project | Description | Stack |
 |---|---|---|
-| [🏥 Healthcare No-Show Predictor](https://github.com/gketan456/no-show-platform) | Predicts patient no-show risk · 110K+ records · AUC 0.67 · [Live Demo](https://no-show-frontend.vercel.app) | FastAPI · React · PostgreSQL |
-| [🔐 Phishing URL Detector](https://github.com/gketan456/Identification-of-Phising-websites-and-URLs) | 97.4% accuracy · 10 ML models · Published research | Flask · Scikit-learn |
-| [✈️ Airline Satisfaction Predictor](https://github.com/gketan456/airline-customer-satisfaction) | Random Forest · 129K passenger records | Flask · Scikit-learn |
+| [🏥 Healthcare No-Show Predictor](https://github.com/KetanGopaluni/no-show-platform) | Predicts patient no-show risk · 110K+ records · AUC 0.67 · [Live Demo](https://no-show-frontend.vercel.app) | FastAPI · React · PostgreSQL |
+| [🔍 Stack Overflow RAG System](https://github.com/KetanGopaluni/stackoverflow-rag) | RAG pipeline over 1000+ Stack Overflow posts · semantic search · cited answers · production-structured code | LangChain · ChromaDB · Groq · Streamlit |
+| [🔐 Phishing URL Detector](https://github.com/KetanGopaluni/Identification-of-Phising-websites-and-URLs) | 97.4% accuracy · 10 ML models · Published research | Flask · Scikit-learn |
+| [✈️ Airline Satisfaction Predictor](https://github.com/KetanGopaluni/airline-customer-satisfaction) | Random Forest · 129K passenger records | Flask · Scikit-learn |
 
 ---
 
